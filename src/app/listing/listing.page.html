@@ -1,0 +1,23 @@
+<ion-content>
+  <div class="header">
+    <h1>Home</h1>
+  </div>
+
+  <app-searchbar></app-searchbar>
+
+  <div class="categories">
+    <app-category-item
+      *ngFor="let item of categories"
+      [item]="item"
+    ></app-category-item>
+  </div>
+
+  <h1 class="list-header">Popular</h1>
+  <div class="food-list">
+    <app-food-card
+      *ngFor="let food of foods"
+      [item]="food"
+      (clicked)="goToDetails(food.id)"
+    ></app-food-card>
+  </div>
+</ion-content>

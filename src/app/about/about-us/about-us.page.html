@@ -1,0 +1,96 @@
+<ion-content>
+  <div class="main_content_div">
+    <ion-buttons slot="start" class="menu-btn">
+      <ion-menu-button color="light"></ion-menu-button>
+    </ion-buttons>
+
+    <div class="user_div">
+      <div class="first_div">
+        <ion-label class="username">About Us</ion-label>
+      </div>
+    </div>
+
+    <div class="content_div">
+      <div class="test_details">
+        <ion-grid fixed>
+          <ion-row>
+            <div class="flex_div">
+              <div class="round_div">
+                <img src="./assets/images/user1.png" alt="User 1" />
+              </div>
+              <div class="details" id="rad">
+                <ion-label class="float" position="floating">Name</ion-label>
+                <ion-label class="bold_lbl">Alex Johnson</ion-label>
+                <ion-label class="small_lbl">alex.johnson@example.com</ion-label>
+              </div>
+            </div>
+          </ion-row>
+
+          <ion-row>
+            <div class="flex_div">
+              <div class="round_div">
+                <img src="./assets/images/user2.png" alt="User 2" />
+              </div>
+              <div class="details" id="ram">
+                <ion-label class="float2" position="floating">Name</ion-label>
+                <ion-label class="bold_lbl">Taylor Smith</ion-label>
+                <ion-label class="small_lbl">taylor.smith@example.com</ion-label>
+              </div>
+            </div>
+          </ion-row>
+
+          <ion-row>
+            <div class="flex_div">
+              <div class="round_div">
+                <img src="./assets/images/user3.png" alt="User 3" />
+              </div>
+              <div class="details" id="llg">
+                <ion-label class="float3" position="floating">Name</ion-label>
+                <ion-label class="bold_lbl">Jordan Lee</ion-label>
+                <ion-label class="small_lbl">jordan.lee@example.com</ion-label>
+              </div>
+            </div>
+          </ion-row>
+        </ion-grid>
+      </div>
+
+      <section class="contact">
+        <ion-label class="h1-con">Contact Us</ion-label>
+        <div class="login-form ion-padding">
+          <div class="form-input">
+            <ion-icon name="person-outline"></ion-icon>
+            <ion-item>
+              <ion-label position="floating">NAME</ion-label>
+              <ion-input type="text"></ion-input>
+            </ion-item>
+          </div>
+          <div class="form-input">
+            <ion-icon name="mail-outline"></ion-icon>
+            <ion-item>
+              <ion-label position="floating">EMAIL</ion-label>
+              <ion-input type="email"></ion-input>
+            </ion-item>
+          </div>
+          <div class="form-input">
+            <ion-icon name="paper-plane-outline"></ion-icon>
+            <ion-item>
+              <ion-label position="floating">MESSAGE</ion-label>
+              <ion-input type="text"></ion-input>
+            </ion-item>
+          </div>
+        </div>
+
+        <div class="action-buttons ion-padding">
+          <ion-button
+            size="large"
+            class="login-button"
+            routerLink="/contact-us"
+            (click)="presentAlert()"
+          >
+            Contact Us
+          </ion-button>
+        </div>
+      </section>
+    </div>
+  </div>
+</ion-content>

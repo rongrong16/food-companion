@@ -1,0 +1,205 @@
+.main_content_div {
+  width: 100%;
+  .menu_btn {
+    position: absolute;
+    top: 40px;
+    left: 10px;
+  }
+  ion-label {
+    display: block;
+  }
+  .user_div {
+    padding: 20px;
+    width: 100%;
+    height: 400px;
+    background: rgb(228, 199, 165);
+    background: radial-gradient(
+      circle,
+      rgba(228, 199, 165, 1) 0%,
+      rgba(209, 179, 153, 1) 100%
+    );
+    display: flex;
+    justify-content: space-between;
+    padding-top: 40px;
+
+    .first_div {
+      padding-top: 20px;
+      .username {
+        font-size: 45px;
+        color: white;
+        font-weight: 600;
+      }
+    }
+    .user_back {
+      height: 100px;
+      width: 80px;
+      border: 3px solid white;
+      background-position: top;
+      background-size: cover;
+      background-repeat: no-repeat;
+      border-radius: 7px;
+    }
+  }
+  .content_div {
+    background: white;
+    width: 100%;
+    border-top-left-radius: 75px;
+    border-top-right-radius: 75px;
+    margin-top: -245px;
+    padding: 20px;
+    padding-top: 30px;
+    .test_details {
+      width: 100%;
+      border-radius: 5px;
+      // box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+      padding: 10px;
+      ion-grid {
+        padding: 0;
+        ion-col {
+          padding: 10px;
+        }
+        .float {
+          position: absolute;
+          margin-top: 33em;
+          font-weight: bolder;
+          font-size: 0.7rem;
+          top: -145px;
+          left: 16em;
+          color: gray;
+        }
+        .float2 {
+          position: absolute;
+          margin-top: 45em;
+          font-weight: bolder;
+          font-size: 0.7rem;
+          top: -153px;
+          left: 16em;
+          color: gray;
+        }
+        .float3 {
+          position: absolute;
+          margin-top: 57em;
+          font-weight: bolder;
+          font-size: 0.7rem;
+          top: -159px;
+          left: 16em;
+          color: gray;
+        }
+        .flex_div {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          .round_div {
+            height: 110px;
+            width: 110px;
+            border-radius: 100%;
+            background: rgb(228, 199, 165);
+            position: relative;
+            top: 1.3em;
+            img {
+              width: 80px;
+              position: absolute;
+              top: -30%;
+              left: 50%;
+              transform: translate(-50%, 50%);
+            }
+          }
+          .details {
+            margin-bottom: 1em;
+            margin-top: 4em;
+            text-align: center;
+
+            .bold_lbl {
+              font-weight: 600;
+              font-size: 12px;
+            }
+            .small_lbl {
+              font-size: 10px;
+            }
+          }
+          #rad {
+            background: rgba(146, 146, 146, 0.356);
+            padding-top: 10px;
+            padding-left: 48px;
+            padding-bottom: 10px;
+            padding-right: 49px;
+            border-radius: 15px;
+            margin-left: 3em;
+          }
+          #ram {
+            background: rgba(146, 146, 146, 0.356);
+            padding-top: 10px;
+            padding-left: 42px;
+            padding-bottom: 10px;
+            padding-right: 47px;
+            border-radius: 15px;
+            margin-left: 3em;
+          }
+          #llg {
+            background: rgba(146, 146, 146, 0.356);
+            padding-top: 10px;
+            padding-left: 64px;
+            padding-bottom: 10px;
+            padding-right: 74px;
+            border-radius: 15px;
+            margin-left: 2.7em;
+          }
+        }
+      }
+    }
+    .list_div {
+      display: flex;
+      justify-content: space-between;
+      border-radius: 5px;
+      box-shadow: 0px 3px 6px rgba(0, 0, 0, 0.3);
+      margin-top: 20px;
+      padding: 15px;
+
+      ion-icon {
+        font-size: 20px;
+      }
+    }
+    .login-form {
+      .form-input {
+        position: relative;
+        margin-bottom: 10px;
+        ion-item::part(native) {
+          padding-left: 0;
+        }
+        ion-icon {
+          position: absolute;
+          top: 15px;
+          z-index: 2;
+          font-size: 1.2rem;
+          left: 5px;
+        }
+        ion-label {
+          position: absolute;
+          margin-left: 35px;
+          font-weight: bolder;
+          font-size: 0.8rem;
+          top: 3px;
+        }
+        ion-input {
+          font-size: 0.9rem;
+          --padding-start: 36px;
+          --padding-top: 36px;
+          color: #7b7b7b;
+        }
+      }
+    }
+    .action-buttons {
+      text-align: center;
+      .login-button {
+        --background: rgb(228, 199, 165);
+        width: 100%;
+        font-weight: bold;
+      }
+    }
+    .h1-con {
+      margin-top: 3em;
+      font-size: 20px;
+      font-weight: bolder;
+    }
+  }
+}

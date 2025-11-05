@@ -1,0 +1,94 @@
+<ion-content>
+  <div class="main_content_div">
+    <ion-buttons slot="start" class="menu-btn">
+      <ion-menu-button color="light"></ion-menu-button>
+    </ion-buttons>
+
+    <div class="user_div">
+      <div
+        class="user_back"
+        [style.backgroundImage]="'url(assets/images/profile-bg.png)'"
+      ></div>
+      <div class="first_div">
+        <ion-label class="username">Alex Morgan</ion-label>
+        <ion-label class="small-email">alex.morgan@example.com</ion-label>
+      </div>
+    </div>
+
+    <div class="content_div">
+      <div class="test_details">
+        <ion-grid fixed>
+          <ion-row>
+            <ion-col size="6">
+              <div class="flex_div">
+                <div class="round_div">
+                  <img src="./assets/images/add.png" alt="Following" />
+                </div>
+                <div class="details">
+                  <ion-label class="bold_lbl">Following</ion-label>
+                  <ion-label class="small_lbl">120</ion-label>
+                </div>
+              </div>
+            </ion-col>
+
+            <ion-col size="6">
+              <div class="flex_div">
+                <div class="round_div">
+                  <img src="./assets/images/followers.png" alt="Followers" />
+                </div>
+                <div class="details">
+                  <ion-label class="bold_lbl">Followers</ion-label>
+                  <ion-label class="small_lbl">310</ion-label>
+                </div>
+              </div>
+            </ion-col>
+
+            <ion-col size="6">
+              <div class="flex_div">
+                <div class="round_div">
+                  <img src="./assets/images/heart.png" alt="Favorites" />
+                </div>
+                <div class="details">
+                  <ion-label class="bold_lbl">Favorites</ion-label>
+                  <ion-label class="small_lbl">Recipes</ion-label>
+                </div>
+              </div>
+            </ion-col>
+
+            <ion-col size="6">
+              <div class="flex_div">
+                <div class="round_div">
+                  <img src="./assets/images/bookmark.png" alt="Saved" />
+                </div>
+                <div class="details">
+                  <ion-label class="bold_lbl">Saved</ion-label>
+                  <ion-label class="small_lbl">Recipes</ion-label>
+                </div>
+              </div>
+            </ion-col>
+          </ion-row>
+        </ion-grid>
+      </div>
+
+      <div class="list_div">
+        <ion-label>Edit Profile</ion-label>
+        <ion-icon name="chevron-forward-outline"></ion-icon>
+      </div>
+
+      <div class="list_div">
+        <ion-label>Meal Plans</ion-label>
+        <ion-icon name="chevron-forward-outline"></ion-icon>
+      </div>
+
+      <div class="list_div">
+        <ion-label>Social Sharing</ion-label>
+        <ion-icon name="chevron-forward-outline"></ion-icon>
+      </div>
+
+      <div class="list_div" routerLink="/login">
+        <ion-label>Logout</ion-label>
+        <ion-icon name="chevron-forward-outline"></ion-icon>
+      </div>
+    </div>
+  </div>
+</ion-content>
